@@ -1,1 +1,5 @@
-Welcome to the dreadfear wiki!
+# Journey bein
+
+
+## Scaffold
+### Scaffold not showing as bar
